@@ -2,7 +2,7 @@ name: Deploy HF TTS Space
 
 on:
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - 'hf_space/**'
   workflow_dispatch:

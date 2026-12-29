@@ -71,14 +71,12 @@ const MainMenu: React.FC<MainMenuProps> = ({
         <button
           className={`lang-btn ${language === 'uk' ? 'active' : ''}`}
           aria-pressed={language === 'uk'}
-          aria-pressed={language === 'uk'}
           onClick={() => setLanguage('uk')}
         >
           <img src={flagUk} alt="UK" />
         </button>
         <button
           className={`lang-btn ${language === 'en' ? 'active' : ''}`}
-          aria-pressed={language === 'en'}
           aria-pressed={language === 'en'}
           onClick={() => setLanguage('en')}
         >
